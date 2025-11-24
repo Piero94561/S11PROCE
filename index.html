@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MotoRider - Tu mundo en dos ruedas</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <!-- NAV SUPERIOR - carrito, usuario-->
+    <nav class="top-nav">
+      <div class="container">
+        <ul>
+          <li><a href="#carrito">Carrito</a></li>
+          <li><a href="#cuenta">Mi Cuenta</a></li>
+        </ul>
+      </div>
+    </nav>
+    <!-- HEADER PRINCIPAL-->
+    <header class="main-header">
+      <div class="container">
+        <nav class="main-nav"><a href="#"><img class="logo" src="./media/logo.png" alt="logo motos"></a>
+          <ul class="nav-links">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#motos">Motos</a></li>
+            <li><a href="#accesorios">Accesorios</a></li>
+            <li><a href="#servicio">Servicio Técnico</a></li>
+            <li><a href="#galeria">Galería</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <!-- FORMULARIO DE REGISTRO DE MOTOS-->
+    <section class="form-section">
+      <div class="container">
+        <h2>Registrar Moto</h2>
+        <form id="formMoto">
+          <label>Modelo:</label>
+          <input id="modelo" type="text" required>
+          <label>Cilindrada (cc):</label>
+          <input id="cilindrada" type="number" required>
+          <label>Tipo:</label>
+          <select id="tipo">
+            <option value="urbana">Urbana</option>
+            <option value="deportiva">Deportiva</option>
+            <option value="touring">Touring</option>
+            <option value="eléctrica">Eléctrica</option>
+          </select>
+          <label>Precio (S/.):</label>
+          <input id="precio" type="number" required>
+          <button type="submit">Registrar Moto</button>
+        </form>
+      </div>
+    </section>
+    <!-- SECCIÓN PRINCIPAL-->
+    <section class="featured-section">
+      <div class="container">
+        <h2 class="section-title">Motos Destacadas</h2>
+        <ul class="products-grid">
+          <!-- Producto 1-->
+          <li class="product-card">
+            <div class="product-image"><img src="./media/kawa.jpg" alt="Moto deportiva"></div>
+            <div class="product-info">
+              <h3 class="product-title">Moto Deportiva X-500</h3>
+              <p class="product-description">Motor 500cc, frenos ABS y diseño aerodinámico.</p>
+              <p class="product-price">S/. 12,500.00</p>
+              <button class="btn">Ver Detalles</button>
+            </div>
+          </li>
+          <!-- Producto 2-->
+          <li class="product-card">
+            <div class="product-image"><img src="./media/negra.jpg" alt="Moto touring"></div>
+            <div class="product-info">
+              <h3 class="product-title">Adventure Tourer 400</h3>
+              <p class="product-description">Ideal para viajes largos con comodidad premium.</p>
+              <p class="product-price">S/. 17,900.00</p>
+              <button class="btn">Ver Detalles</button>
+            </div>
+          </li>
+          <!-- Producto 3-->
+          <li class="product-card">
+            <div class="product-image"><img src="./media/negra2.jpg" alt="Moto urbana"></div>
+            <div class="product-info">
+              <h3 class="product-title">Urban Street 150</h3>
+              <p class="product-description">Ligera, económica y perfecta para ciudad.</p>
+              <p class="product-price">S/. 7,200.00</p>
+              <button class="btn">Ver Detalles</button>
+            </div>
+          </li>
+          <!-- Producto 4-->
+          <li class="product-card">
+            <div class="product-image"><img src="./media/pani.jpg" alt="Moto clásica"></div>
+            <div class="product-info">
+              <h3 class="product-title">Retro Classic 250</h3>
+              <p class="product-description">Estilo vintage con tecnología moderna.</p>
+              <p class="product-price">S/. 9,800.00</p>
+              <button class="btn">Ver Detalles</button>
+            </div>
+          </li>
+          <!-- Producto 5-->
+          <li class="product-card">
+            <div class="product-image"><img src="./media/roja.jpg" alt="Moto eléctrica"></div>
+            <div class="product-info">
+              <h3 class="product-title">E-Moto Pro</h3>
+              <p class="product-description">Cero emisiones, carga rápida, 85 km de autonomía.</p>
+              <p class="product-price">S/. 6,900.00</p>
+              <button class="btn">Ver Detalles</button>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+    <!-- FOOTER-->
+    <footer>
+      <div class="container">
+        <div class="footer-content">
+          <!-- COL 1-->
+          <nav class="footer-nav">
+            <h3>Corporativo</h3>
+            <ul>
+              <li><a href="#">MotoRider Perú</a></li>
+              <li><a href="#">Trabaja con Nosotros</a></li>
+              <li><a href="#">Prensa y Noticias</a></li>
+            </ul>
+          </nav>
+          <!-- COL 2-->
+          <nav class="footer-nav">
+            <h3>Atención al Cliente</h3>
+            <ul>
+              <li><a href="#">Contacto</a></li>
+              <li><a href="#">Garantías y devoluciones</a></li>
+              <li><a href="#">Preguntas frecuentes</a></li>
+              <li><a href="#">Políticas de envío</a></li>
+              <li><a href="#">Términos y Condiciones</a></li>
+            </ul>
+          </nav>
+          <!-- COL 3-->
+          <nav class="footer-nav">
+            <h3>Redes Sociales</h3>
+            <ul>
+              <li><a href="#">MotoRiderOficial</a></li>
+              <li><a href="#">MotoRiderPerú</a></li>
+              <li><a href="#">RidersClub</a></li>
+              <li><a href="#">MotoRiderTV</a></li>
+            </ul>
+          </nav>
+        </div>
+        <p class="copyright">© 2025 MotoRider Perú. Todos los derechos reservados.</p>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

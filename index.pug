@@ -1,0 +1,163 @@
+doctype html
+html(lang="es")
+  head
+    meta(charset="UTF-8")
+    meta(name="viewport", content="width=device-width, initial-scale=1.0")
+    title MotoRider - Tu mundo en dos ruedas
+    link(rel="stylesheet", href="styles.css")
+
+  body
+
+    // NAV SUPERIOR - carrito, usuario
+    nav.top-nav
+      .container
+        ul
+          li
+            a(href="#carrito") Carrito
+          li
+            a(href="#cuenta") Mi Cuenta
+
+    // HEADER PRINCIPAL
+    header.main-header
+      .container
+        nav.main-nav
+          a(href="#")
+            img.logo(src="./media/logo.png", alt="logo motos")
+          ul.nav-links
+            li
+              a(href="#inicio") Inicio
+            li
+              a(href="#motos") Motos
+            li
+              a(href="#accesorios") Accesorios
+            li
+              a(href="#servicio") Servicio Técnico
+            li
+              a(href="#galeria") Galería
+
+    // FORMULARIO DE REGISTRO DE MOTOS
+    section.form-section
+      .container
+        h2 Registrar Moto
+        form#formMoto
+          label Modelo:
+          input#modelo(type="text", required)
+
+          label Cilindrada (cc):
+          input#cilindrada(type="number", required)
+
+          label Tipo:
+          select#tipo
+            option(value="urbana") Urbana
+            option(value="deportiva") Deportiva
+            option(value="touring") Touring
+            option(value="eléctrica") Eléctrica
+
+          label Precio (S/.):
+          input#precio(type="number", required)
+
+          button(type="submit") Registrar Moto
+
+    // SECCIÓN PRINCIPAL
+    section.featured-section
+      .container
+        h2.section-title Motos Destacadas
+        ul.products-grid
+
+          // Producto 1
+          li.product-card
+            .product-image
+              img(src="./media/kawa.jpg", alt="Moto deportiva")
+            .product-info
+              h3.product-title Moto Deportiva X-500
+              p.product-description Motor 500cc, frenos ABS y diseño aerodinámico.
+              p.product-price S/. 12,500.00
+              button.btn Ver Detalles
+
+          // Producto 2
+          li.product-card
+            .product-image
+              img(src="./media/negra.jpg", alt="Moto touring")
+            .product-info
+              h3.product-title Adventure Tourer 400
+              p.product-description Ideal para viajes largos con comodidad premium.
+              p.product-price S/. 17,900.00
+              button.btn Ver Detalles
+
+          // Producto 3
+          li.product-card
+            .product-image
+              img(src="./media/negra2.jpg", alt="Moto urbana")
+            .product-info
+              h3.product-title Urban Street 150
+              p.product-description Ligera, económica y perfecta para ciudad.
+              p.product-price S/. 7,200.00
+              button.btn Ver Detalles
+
+          // Producto 4
+          li.product-card
+            .product-image
+              img(src="./media/pani.jpg", alt="Moto clásica")
+            .product-info
+              h3.product-title Retro Classic 250
+              p.product-description Estilo vintage con tecnología moderna.
+              p.product-price S/. 9,800.00
+              button.btn Ver Detalles
+
+          // Producto 5
+          li.product-card
+            .product-image
+              img(src="./media/roja.jpg", alt="Moto eléctrica")
+            .product-info
+              h3.product-title E-Moto Pro
+              p.product-description Cero emisiones, carga rápida, 85 km de autonomía.
+              p.product-price S/. 6,900.00
+              button.btn Ver Detalles
+
+    // FOOTER
+    footer
+      .container
+        .footer-content
+
+          // COL 1
+          nav.footer-nav
+            h3 Corporativo
+            ul
+              li
+                a(href="#") MotoRider Perú
+              li
+                a(href="#") Trabaja con Nosotros
+              li
+                a(href="#") Prensa y Noticias
+
+          // COL 2
+          nav.footer-nav
+            h3 Atención al Cliente
+            ul
+              li
+                a(href="#") Contacto
+              li
+                a(href="#") Garantías y devoluciones
+              li
+                a(href="#") Preguntas frecuentes
+              li
+                a(href="#") Políticas de envío
+              li
+                a(href="#") Términos y Condiciones
+
+          // COL 3
+          nav.footer-nav
+            h3 Redes Sociales
+            ul
+              li
+                a(href="#") MotoRiderOficial
+              li
+                a(href="#") MotoRiderPerú
+              li
+                a(href="#") RidersClub
+              li
+                a(href="#") MotoRiderTV
+
+        p.copyright © 2025 MotoRider Perú. Todos los derechos reservados.
+
+    script(src="script.js") 
